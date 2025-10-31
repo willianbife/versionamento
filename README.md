@@ -1,30 +1,30 @@
 # versionamento
 Repositorio de projetos da unidade de versionamento e colaboração do Curso tectnico de informatica para internet do SENAI - MA
 
-🙋‍♂️ Apresentação Pessoal
+# 🙋‍♂️ Apresentação Pessoal
 
 Nome: Willian 
 Data: 31/10/2025
 
-👋 Quem sou eu
+# 👋 Quem sou eu
 
 Meu nome é willian, tenho 17 anos, estudo no ensino medio, e estou fazendo cursoo no senai
 
-🎓 Formação
+# 🎓 Formação
 Atualmente fazendo curso no senai de tecnico em informatica para internet, e fazendo o ensino medio 
 Principais aprendizados ou conquistas
 
-🚀 Linguagens
+# 🚀 Linguagens
 JavaScirpt, Html e css
 
-🌍 Idiomas
+# 🌍 Idiomas
 Portugues Brasileiro, e ingles mediano
 
-🎨 Criatividade / Comunicação / Trabalho em equipe
+# 🎨 Criatividade / Comunicação / Trabalho em equipe
 
 Otimo em trabalho em equipe e a dar suporte
 
-🌱 Interesses
+# 🌱 Interesses
 
 Interesse em programação
 
